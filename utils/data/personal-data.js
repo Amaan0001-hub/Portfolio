@@ -7,11 +7,7 @@ export const personalData = {
   phone: '+917860035167',
   address: 'Abul Fazal Enclave, Jamia Nagar, Okhla - New Delhi – 110025, India',
   github: 'https://github.com/Amaan0001-hub',
-  facebook: 'https://www.facebook.com/abusaid.riyaz/',
   linkedIn: 'https://www.linkedin.com/in/amaank143/',
-  twitter: 'https://twitter.com/said7388',
-  stackOverflow: 'https://stackoverflow.com/users/16840768/abu-said',
-  leetcode: "https://leetcode.com/said3812/",
-  devUsername: "said7388",
-  resume: "https://drive.google.com/file/d/1Ia-TgEHVnucgmJ1leB4J1CqpzHVyAXdw/view?usp=drive_link"
+  devUsername: "Amaan0001-hub",
+  resume: "https://drive.google.com/file/d/1CSsgN_Ji7EOvwN_rl5SIB1kQTorhT1l3/view?usp=drivesdk"
 }
